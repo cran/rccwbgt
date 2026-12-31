@@ -1,0 +1,13 @@
+56973e7bf03d40a68846cd53f9cecc8e *DESCRIPTION
+871d882cdf5e44963b00772d5904818f *NAMESPACE
+26f7d36f1fa67768d3d661502c4dedba *R/rccwbgt.R
+ff5d5973d10fcb7d8f716c5d3cad20be *inst/CITATION
+86d3f3a95c324c9479bd8986968f4327 *inst/LICENSES/Apache-2.0.txt
+950b33b5029a891eba0b1d0e39997136 *man/calculate.Rd
+1223e775c61bb6997570fb3c296da3ed *src/Makevars
+b9c2e6753ed9114d663791678829ab96 *src/model.h
+f50034be43929ea578745c785ec3b2f7 *src/r_api.c
+8b412ae5419690beea96895bb1dc17d8 *src/rccwbgt.c
+2b0056b87a1f93382a0f06ae016a3542 *src/rccwbgt.h
+fb0cc5f30165d8fe0bbf12bae19d245c *tests/model.R
+697d68d520471899463e0ab398a4b624 *tests/station.csv
